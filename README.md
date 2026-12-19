@@ -16,6 +16,10 @@ Apple Silicon launcher that locally builds Halo: Reach from your own extracted X
 
 The source ZIP contains the launcher and build files. Supply your own extracted Xbox 360 game and DLC files.
 
+## Credits
+
+OpenAI Codex contributed macOS launcher and build tooling, the public SDK integration, and local verification. The upstream RecompiledHaloReach and ReXGlue contributors retain credit for their work.
+
 ## Support
 
 [Support Robert McNiel’s porting work on Venmo](https://www.venmo.com/u/Rob808_2002).
